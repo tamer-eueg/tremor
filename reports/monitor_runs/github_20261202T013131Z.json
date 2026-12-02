@@ -1,0 +1,67 @@
+{
+  "name": "github",
+  "checked_at": "2026-12-02T01:31:31Z",
+  "status": "checked",
+  "compared_against": "2026-11-30T18:38:11Z",
+  "total_changes": 6,
+  "breaking_count": 0,
+  "non_breaking_count": 6,
+  "changes": [
+    {
+      "severity": "NON-BREAKING",
+      "kind": "new_optional_parameter",
+      "path": "/agents/repos/{owner}/{repo}/automations",
+      "method": "GET",
+      "param": "tag_id",
+      "in": "query",
+      "detail": "New optional parameter 'tag_id' (query) added to GET /agents/repos/{owner}/{repo}/automations."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "new_optional_parameter",
+      "path": "/agents/repos/{owner}/{repo}/automations",
+      "method": "GET",
+      "param": "is_tag_membership_included",
+      "in": "query",
+      "detail": "New optional parameter 'is_tag_membership_included' (query) added to GET /agents/repos/{owner}/{repo}/automations."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "new_optional_parameter",
+      "path": "/agents/repos/{owner}/{repo}/automations/{automation_id}",
+      "method": "GET",
+      "param": "is_tag_membership_included",
+      "in": "query",
+      "detail": "New optional parameter 'is_tag_membership_included' (query) added to GET /agents/repos/{owner}/{repo}/automations/{automation_id}."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/agents/repos/{owner}/{repo}/automation-tags",
+      "method": null,
+      "detail": "New endpoint /agents/repos/{owner}/{repo}/automation-tags was added."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/agents/repos/{owner}/{repo}/automation-tags/{tag_id}",
+      "method": null,
+      "detail": "New endpoint /agents/repos/{owner}/{repo}/automation-tags/{tag_id} was added."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/agents/repos/{owner}/{repo}/automations/{automation_id}/tags/{tag_id}",
+      "method": null,
+      "detail": "New endpoint /agents/repos/{owner}/{repo}/automations/{automation_id}/tags/{tag_id} was added."
+    }
+  ],
+  "patches": [
+    {
+      "file": "examples/sample_integration.py",
+      "sites_matched": 3,
+      "sites_affected": 0,
+      "status": "nothing_to_patch"
+    }
+  ]
+}
