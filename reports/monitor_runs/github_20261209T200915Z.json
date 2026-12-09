@@ -1,0 +1,47 @@
+{
+  "name": "github",
+  "checked_at": "2026-12-09T20:09:15Z",
+  "status": "checked",
+  "compared_against": "2026-12-08T17:49:23Z",
+  "total_changes": 4,
+  "breaking_count": 0,
+  "non_breaking_count": 4,
+  "changes": [
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/orgs/{org}/secret-scanning/custom-patterns/dry-runs",
+      "method": null,
+      "detail": "New endpoint /orgs/{org}/secret-scanning/custom-patterns/dry-runs was added."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "method": null,
+      "detail": "New endpoint /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} was added."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs",
+      "method": null,
+      "detail": "New endpoint /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs was added."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+      "method": null,
+      "detail": "New endpoint /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} was added."
+    }
+  ],
+  "patches": [
+    {
+      "file": "examples/sample_integration.py",
+      "sites_matched": 3,
+      "sites_affected": 0,
+      "status": "nothing_to_patch"
+    }
+  ]
+}
