@@ -1,0 +1,40 @@
+{
+  "name": "github",
+  "checked_at": "2026-12-16T01:59:50Z",
+  "status": "checked",
+  "compared_against": "2026-12-15T00:52:13Z",
+  "total_changes": 3,
+  "breaking_count": 0,
+  "non_breaking_count": 3,
+  "changes": [
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/repos/{owner}/{repo}/dependabot/updates",
+      "method": null,
+      "detail": "New endpoint /repos/{owner}/{repo}/dependabot/updates was added."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/repos/{owner}/{repo}/dependabot/updates/multi-ecosystem-groups/{group_name}",
+      "method": null,
+      "detail": "New endpoint /repos/{owner}/{repo}/dependabot/updates/multi-ecosystem-groups/{group_name} was added."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/repos/{owner}/{repo}/dependabot/updates/{update_job_id}",
+      "method": null,
+      "detail": "New endpoint /repos/{owner}/{repo}/dependabot/updates/{update_job_id} was added."
+    }
+  ],
+  "patches": [
+    {
+      "file": "examples/sample_integration.py",
+      "sites_matched": 3,
+      "sites_affected": 0,
+      "status": "nothing_to_patch"
+    }
+  ]
+}
