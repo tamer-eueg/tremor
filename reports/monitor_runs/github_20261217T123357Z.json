@@ -1,0 +1,33 @@
+{
+  "name": "github",
+  "checked_at": "2026-12-17T12:33:57Z",
+  "status": "checked",
+  "compared_against": "2026-12-16T16:48:50Z",
+  "total_changes": 2,
+  "breaking_count": 0,
+  "non_breaking_count": 2,
+  "changes": [
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud",
+      "method": null,
+      "detail": "New endpoint /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud was added."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "endpoint_added",
+      "path": "/enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations",
+      "method": null,
+      "detail": "New endpoint /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations was added."
+    }
+  ],
+  "patches": [
+    {
+      "file": "examples/sample_integration.py",
+      "sites_matched": 3,
+      "sites_affected": 0,
+      "status": "nothing_to_patch"
+    }
+  ]
+}
