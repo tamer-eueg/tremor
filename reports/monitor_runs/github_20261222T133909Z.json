@@ -1,0 +1,37 @@
+{
+  "name": "github",
+  "checked_at": "2026-12-22T13:39:09Z",
+  "status": "checked",
+  "compared_against": "2026-12-21T14:30:49Z",
+  "total_changes": 2,
+  "breaking_count": 0,
+  "non_breaking_count": 2,
+  "changes": [
+    {
+      "severity": "NON-BREAKING",
+      "kind": "new_optional_parameter",
+      "path": "/repos/{owner}/{repo}/issues/{issue_number}/artifacts/{artifact_number}",
+      "method": "GET",
+      "param": "per_page",
+      "in": "query",
+      "detail": "New optional parameter 'per_page' (query) added to GET /repos/{owner}/{repo}/issues/{issue_number}/artifacts/{artifact_number}."
+    },
+    {
+      "severity": "NON-BREAKING",
+      "kind": "new_optional_parameter",
+      "path": "/repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}",
+      "method": "GET",
+      "param": "per_page",
+      "in": "query",
+      "detail": "New optional parameter 'per_page' (query) added to GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}."
+    }
+  ],
+  "patches": [
+    {
+      "file": "examples/sample_integration.py",
+      "sites_matched": 3,
+      "sites_affected": 0,
+      "status": "nothing_to_patch"
+    }
+  ]
+}
